@@ -1,11 +1,14 @@
+
 <!doctype html>
 <html lang="es">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Archi Pastelería & Panadería</title>
+
   <link rel="stylesheet" href="styles.css">
-<link rel="stylesheet" href="complete.css">
+  <link rel="stylesheet" href="complete.css">
+  <link rel="stylesheet" href="ux.css">
 </head>
 <body>
 
@@ -72,7 +75,14 @@
           <p id="loginMessage" class="login-message" role="status" aria-live="polite"></p>
         </form>
 
-        <div class="access-options"><button type="button" id="register">Crear cuenta</button><button type="button" id="recover">Recuperar contraseña</button><button type="button" id="demo">Explorar demostración</button><button type="button" id="demoAdmin">Ver administrador de demostración</button></div><p id="connection" class="login-help"></p>
+        <div class="access-options">
+          <button type="button" id="register">Crear cuenta</button>
+          <button type="button" id="recover">Recuperar contraseña</button>
+          <button type="button" id="demo">Explorar demostración</button>
+          <button type="button" id="demoAdmin">Ver administrador de demostración</button>
+        </div>
+
+        <p id="connection" class="login-help"></p>
       </div>
     </div>
   </section>
@@ -100,6 +110,7 @@
 
     <div class="page-content">
 
+      <!-- PRESENTACIÓN -->
       <section class="hero">
         <div class="hero-copy">
           <p class="eyebrow">ARCHI PASTELERÍA & PANADERÍA</p>
@@ -113,6 +124,7 @@
         </div>
       </section>
 
+      <!-- CATEGORÍAS -->
       <section class="content-section">
         <div class="section-title-row">
           <div>
@@ -127,18 +139,22 @@
             <img src="img/cat_pasteles.png" alt="Pasteles">
             <span>Pasteles</span>
           </button>
+
           <button class="category-card" data-category="Panes" type="button">
             <img src="img/cat_panes.png" alt="Panes">
             <span>Panes</span>
           </button>
+
           <button class="category-card" data-category="Postres" type="button">
             <img src="img/cat_postres.png" alt="Postres">
             <span>Postres</span>
           </button>
+
           <button class="category-card" data-category="Galletas" type="button">
             <img src="img/cat_galletas.png" alt="Galletas">
             <span>Galletas</span>
           </button>
+
           <button class="category-card" data-category="Bebidas" type="button">
             <img src="img/cat_bebidas.png" alt="Bebidas">
             <span>Bebidas</span>
@@ -146,11 +162,13 @@
         </div>
       </section>
 
+      <!-- PROMOCIÓN -->
       <section class="bread-promo bread-promo-transparent">
         <img src="img/pan_fresco_transparente.png"
              alt="Pan fresco todos los días - variedad de panes artesanales">
       </section>
 
+      <!-- PRODUCTOS RECOMENDADOS -->
       <section class="content-section">
         <div class="section-title-row">
           <div>
@@ -161,62 +179,85 @@
         </div>
 
         <div class="products-grid">
+
+          <!-- PRODUCTO 1 -->
           <article class="product-card">
             <div class="product-image-wrap">
               <img src="img/torta_chocolate.png" alt="Torta de Chocolate">
-              <button class="favorite-button" data-product="Torta de Chocolate" type="button" aria-label="Agregar Torta de Chocolate a favoritos">♡</button>
+              <button class="favorite-button" data-product="Torta de Chocolate"
+                      type="button" aria-label="Agregar Torta de Chocolate a favoritos">♡</button>
             </div>
             <h3>Torta de Chocolate</h3>
             <p class="product-price">S/60.00</p>
             <p class="stars">★ ★ ★ ★ ☆</p>
-            <button class="add-cart" data-product="Torta de Chocolate" type="button">Agregar al carrito</button>
+            <button class="add-cart" data-product="Torta de Chocolate"
+                    type="button">Agregar al carrito</button>
           </article>
 
+          <!-- PRODUCTO 2 -->
           <article class="product-card">
             <div class="product-image-wrap">
               <img src="img/torta_fresa.png" alt="Torta de Fresa">
-              <button class="favorite-button" data-product="Torta de Fresa" type="button" aria-label="Agregar Torta de Fresa a favoritos">♡</button>
+              <button class="favorite-button" data-product="Torta de Fresa"
+                      type="button" aria-label="Agregar Torta de Fresa a favoritos">♡</button>
             </div>
             <h3>Torta de Fresa</h3>
             <p class="product-price">S/65.00</p>
             <p class="stars">★ ★ ★ ★ ☆</p>
-            <button class="add-cart" data-product="Torta de Fresa" type="button">Agregar al carrito</button>
+            <button class="add-cart" data-product="Torta de Fresa"
+                    type="button">Agregar al carrito</button>
           </article>
 
+          <!-- PRODUCTO 3 -->
           <article class="product-card">
             <div class="product-image-wrap">
               <img src="img/pan_integral.png" alt="Pan Integral">
-              <button class="favorite-button" data-product="Pan Integral" type="button" aria-label="Agregar Pan Integral a favoritos">♡</button>
+              <button class="favorite-button" data-product="Pan Integral"
+                      type="button" aria-label="Agregar Pan Integral a favoritos">♡</button>
             </div>
             <h3>Pan Integral</h3>
             <p class="product-price">S/2.50</p>
             <p class="stars">★ ★ ★ ★ ☆</p>
-            <button class="add-cart" data-product="Pan Integral" type="button">Agregar al carrito</button>
+            <button class="add-cart" data-product="Pan Integral"
+                    type="button">Agregar al carrito</button>
           </article>
+
         </div>
       </section>
 
     </div>
 
+    <!-- NAVEGACIÓN MÓVIL -->
     <nav class="mobile-nav mobile-nav-image" aria-label="Navegación móvil">
       <img src="img/barra_navegacion_archi.png"
            alt="Barra de navegación Archi">
 
-      <button class="mobile-nav-hotspot nav-hotspot-home" data-page="Inicio" type="button" aria-label="Inicio"></button>
-      <button class="mobile-nav-hotspot nav-hotspot-products" data-page="Productos" type="button" aria-label="Productos"></button>
-      <button class="mobile-nav-hotspot nav-hotspot-favorites" data-page="Favoritos" type="button" aria-label="Favoritos"></button>
-      <button class="mobile-nav-hotspot nav-hotspot-profile" data-page="Perfil" type="button" aria-label="Perfil"></button>
+      <button class="mobile-nav-hotspot nav-hotspot-home"
+              data-page="Inicio" type="button" aria-label="Inicio"></button>
+
+      <button class="mobile-nav-hotspot nav-hotspot-products"
+              data-page="Productos" type="button" aria-label="Productos"></button>
+
+      <button class="mobile-nav-hotspot nav-hotspot-favorites"
+              data-page="Favoritos" type="button" aria-label="Favoritos"></button>
+
+      <button class="mobile-nav-hotspot nav-hotspot-profile"
+              data-page="Perfil" type="button" aria-label="Perfil"></button>
     </nav>
 
   </section>
 
+  <!-- CONTENEDOR DE PANTALLAS DINÁMICAS -->
   <section id="workspace" class="view"></section>
-  <!-- MENÚ -->
+
+  <!-- MENÚ LATERAL -->
   <div id="menuOverlay" class="menu-overlay" aria-hidden="true">
     <aside class="side-menu">
+
       <div class="menu-top">
         <img src="img/logo.png" alt="Archi">
-        <button id="closeMenu" class="close-menu" type="button" aria-label="Cerrar menú">×</button>
+        <button id="closeMenu" class="close-menu" type="button"
+                aria-label="Cerrar menú">×</button>
       </div>
 
       <div class="user-card">
@@ -227,10 +268,15 @@
         </div>
       </div>
 
-      <button class="menu-item active" data-menu="Inicio" type="button"><span>⌂</span>Inicio <b>›</b></button>
-      <button class="menu-item" data-menu="Productos" type="button"><span>▦</span>Productos <b>›</b></button>
+      <button class="menu-item active" data-menu="Inicio"
+              type="button"><span>⌂</span>Inicio <b>›</b></button>
 
-      <button id="categoryToggle" class="menu-item" type="button"><span>🧁</span>Categorías <b id="categoryArrow">⌃</b></button>
+      <button class="menu-item" data-menu="Productos"
+              type="button"><span>▦</span>Productos <b>›</b></button>
+
+      <button id="categoryToggle" class="menu-item"
+              type="button"><span>🧁</span>Categorías <b id="categoryArrow">⌃</b></button>
+
       <div id="menuCategories" class="menu-categories">
         <button data-menu="Pasteles" type="button">🍰 Pasteles</button>
         <button data-menu="Panes" type="button">🥐 Panes</button>
@@ -239,23 +285,83 @@
         <button data-menu="Bebidas" type="button">🥤 Bebidas</button>
       </div>
 
-      <button class="menu-item" data-menu="Mis pedidos" type="button"><span>📦</span>Mis pedidos <b>›</b></button>
-      <button class="menu-item" data-menu="Favoritos" type="button"><span>♡</span>Favoritos <b>›</b></button>
-      <button class="menu-item" data-menu="Carrito" type="button"><span>🛒</span>Carrito <b>›</b></button>
-      <button class="menu-item" data-menu="Perfil" type="button"><span>♙</span>Perfil <b>›</b></button>
+      <button class="menu-item" data-menu="Mis pedidos"
+              type="button"><span>📦</span>Mis pedidos <b>›</b></button>
+
+      <button class="menu-item" data-menu="Favoritos"
+              type="button"><span>♡</span>Favoritos <b>›</b></button>
+
+      <button class="menu-item" data-menu="Carrito"
+              type="button"><span>🛒</span>Carrito <b>›</b></button>
+
+      <button class="menu-item" data-menu="Perfil"
+              type="button"><span>♙</span>Perfil <b>›</b></button>
 
       <div class="menu-separator"></div>
-      <button class="logout-button" data-menu="Cerrar sesión" type="button">↪ Cerrar sesión</button>
+
+      <button class="logout-button" data-menu="Cerrar sesión"
+              type="button">↪ Cerrar sesión</button>
+
     </aside>
   </div>
 
+  <!-- MENSAJES DEL SISTEMA -->
   <div id="toast" class="toast" role="status" aria-live="polite"></div>
 
 </main>
 
+<!-- CONFIGURACIÓN DE ARCHI -->
 <script src="config.js"></script>
+
+<!-- CONEXIÓN SUPABASE -->
 <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2/dist/umd/supabase.js"></script>
+
+<!-- FUNCIONES ORIGINALES -->
 <script src="script.js"></script>
 <script src="complete.js"></script>
+
+<!-- NUEVAS FUNCIONES UX -->
+<script src="ux.js"></script>
+
+
+<!-- CONFIGURACIÓN Y BASE DE DATOS -->
+<script src="config.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2/dist/umd/supabase.js"></script>
+
+<!-- FUNCIONES ORIGINALES DE ARCHI -->
+<script src="script.js"></script>
+<script src="complete.js"></script>
+
+
+
+<!-- ASISTENTE VIRTUAL Y COMPROBANTES -->
+<script src="assistant-core.js"></script>
+<script src="assistant.js"></script>
+
+<!-- CONFIGURACIÓN DE ARCHI -->
+<script src="config.js"></script>
+
+<!-- BASE DE DATOS SUPABASE -->
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2/dist/umd/supabase.js"></script>
+
+<!-- FUNCIONES ORIGINALES -->
+<script src="script.js"></script>
+<script src="complete.js"></script>
+
+
+
+
+<!-- CORREO DEL CLIENTE EN EL PEDIDO -->
+<script src="receipt-email.js"></script>
+
+<!-- ASISTENTE Y COMPROBANTES -->
+<script src="assistant-core.js"></script>
+<script src="assistant.js"></script>
+
 </body>
 </html>
+
+
+
+
+

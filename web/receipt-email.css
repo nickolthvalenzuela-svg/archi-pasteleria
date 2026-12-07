@@ -1,0 +1,11 @@
+/* Extensión Archi: campo correo del comprobante en el checkout */
+.archi-receipt-email-fields{border:1px solid #f4c69e;border-radius:18px;margin:16px 0;padding:20px;background:#fff8ef;min-width:0}
+.archi-receipt-email-fields legend{font-family:Georgia,serif;font-weight:700;font-size:22px;color:#592f1e;padding:0 6px}
+.archi-receipt-email-fields>p{color:#664735;margin:8px 0 16px}
+.archi-receipt-email-fields label:not(.archi-receipt-consent){display:block;font-weight:600;margin-top:12px}
+.archi-receipt-email-fields input[type=email]{width:100%;box-sizing:border-box;margin-top:7px;border-radius:12px;padding:12px;border:1px solid #d7ad89;background:#fff;color:#532b1a;font-size:16px}
+.archi-receipt-consent{display:flex!important;gap:9px;align-items:flex-start;margin:16px 0 0;font-weight:400!important}
+.archi-receipt-consent input{width:19px;height:19px;flex:0 0 auto;accent-color:#aa512c}
+.archi-receipt-email-fields .archi-receipt-email-hint{font-size:13px;color:#795545;margin:10px 0 0}
+.archi-receipt-email-fields :focus-visible{outline:3px solid #7b4d2a;outline-offset:2px}
+.archi-receipt-admin-info{font-size:13px;color:#624436;overflow-wrap:anywhere}

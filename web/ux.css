@@ -1,0 +1,15 @@
+/* Complemento UX: mismo estilo crema y naranja que Archi. */
+.ux-tools{display:flex;flex-wrap:wrap;gap:10px;margin:18px 0}
+.ux-link{border:1px solid #e8b88e;background:#ffead3;color:#592b18;border-radius:22px;padding:12px 18px;font-weight:700;cursor:pointer}
+.ux-link:focus-visible,.ux-form :focus-visible{outline:3px solid #416aaf;outline-offset:3px}
+.ux-panel{background:#fff;border:1px solid #efc49f;border-radius:22px;padding:22px;max-width:820px;margin:16px auto;color:#572e1b}
+.ux-form{display:grid;gap:16px}.ux-form label{display:grid;gap:7px;font-weight:650}
+.ux-form input,.ux-form select,.ux-form textarea{padding:13px;border:1px solid #cb9d79;border-radius:10px;font:inherit;max-width:100%;background:#fff;color:#3b261a}
+.ux-note{border-left:4px solid #f77b44;background:#fff7ef;padding:12px 16px;margin:14px 0}
+.ux-error{color:#a52418;font-weight:650;display:block;margin-top:7px}
+.ux-step-list{display:flex;flex-wrap:wrap;gap:9px;margin:12px 0;padding:0;list-style:none}
+.ux-step-list li{background:#ffe6cd;border-radius:14px;padding:8px 10px;font-size:.94rem}
+.ux-stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(145px,1fr));gap:12px}
+.ux-stat{border:1px solid #f0cfb4;background:#ffead5;border-radius:14px;padding:14px}
+.ux-stat strong{display:block;font-size:1.5rem}.ux-stat small{display:block}
+@media(max-width:600px){.ux-panel{padding:14px}.ux-link{min-height:44px}}
